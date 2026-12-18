@@ -7,8 +7,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Ahmedkoriem00">
-    <img src="https://img.shields.io/badge/GitHub-Ahmedkoriem00-181717?style=for-the-badge&logo=github" alt="GitHub"/>
+  <a href="https://github.com/Ahmedkoriem1">
+    <img src="https://img.shields.io/badge/GitHub-Ahmedkoriem1-181717?style=for-the-badge&logo=github" alt="GitHub"/>
   </a>
 </p>
 
@@ -32,15 +32,15 @@
 
 ### 🚀 Featured Projects
 
-- **[E-Sports Booking Hub](https://github.com/Ahmedkoriem00/E-Sports)** — Installable PWA for PlayStation 4 & 5 lounges with QR code access and WhatsApp reservation integration.
-- **[Awlad Ali Markets](https://github.com/Ahmedkoriem00/awlad-ali-markets)** — Bilingual (AR/EN) supermarket web app with product categories, shopping cart, and direct WhatsApp ordering.
-- **[SLT Gloves](https://github.com/Ahmedkoriem00/SLT-Gloves)** — Sign Language Translation Gloves prototype built using ESP32 and flex sensors.
-- **[Fire Alarm Project](https://github.com/Ahmedkoriem00/Fire-alarm-project)** — Automated fire detection and alarm system built as a collaborative university engineering project.
+- **[E-Sports Booking Hub](https://github.com/Ahmedkoriem1/E-Sports)** — Installable PWA for PlayStation 4 & 5 lounges with QR code access and WhatsApp reservation integration.
+- **[Awlad Ali Markets](https://github.com/Ahmedkoriem1/awlad-ali-markets)** — Bilingual (AR/EN) supermarket web app with product categories, shopping cart, and direct WhatsApp ordering.
+- **[SLT Gloves](https://github.com/Ahmedkoriem1/SLT-Gloves)** — Sign Language Translation Gloves prototype built using ESP32 and flex sensors.
+- **[Fire Alarm Project](https://github.com/Ahmedkoriem1/Fire-alarm-project)** — Automated fire detection and alarm system built as a collaborative university engineering project.
 
 ---
 
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Ahmedkoriem00&show_icons=true&theme=tokyonight&hide_border=true" alt="Ahmed's GitHub stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Ahmedkoriem1&show_icons=true&theme=tokyonight&hide_border=true" alt="Ahmed's GitHub stats" />
 </p>
