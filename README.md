@@ -10,6 +10,12 @@
   <a href="https://github.com/Ahmedkoriem1">
     <img src="https://img.shields.io/badge/GitHub-Ahmedkoriem1-181717?style=for-the-badge&logo=github" alt="GitHub"/>
   </a>
+  <a href="https://www.linkedin.com/in/رابط-حسابك-هنا/">
+    <img src="https://img.shields.io/badge/LinkedIn-Ahmed%20Koriem-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="mailto:koriemmedo@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-koriemmedo@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
+  </a>
 </p>
 
 ---
